@@ -715,6 +715,7 @@
   "tag:google.com,2013:googlealerts/feed:9092269376907334241",
   "tag:google.com,2013:googlealerts/feed:9136913467541412902",
   "tag:google.com,2013:googlealerts/feed:9144149633007324819",
+  "tag:google.com,2013:googlealerts/feed:9188797813968013827",
   "tag:google.com,2013:googlealerts/feed:9216749980130568846",
   "tag:google.com,2013:googlealerts/feed:9222350685924203615",
   "tag:google.com,2013:googlealerts/feed:9224662467989297095",
@@ -771,31 +772,32 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 21,
-   "last_ok": "2026-11-29T15:44:13+00:00"
+   "last_ok": "2026-11-29T16:29:28+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 6,
-   "last_ok": "2026-11-29T15:44:14+00:00"
+   "last_ok": "2026-11-29T16:29:29+00:00"
   },
   "Sympla": {
    "alerted": false,
-   "bad_runs": 0,
+   "bad_runs": 1,
    "last_count": 31399,
+   "last_error": "RuntimeError: todas as páginas lidas parecem 'encerradas' (detecção suspeita)",
    "last_ok": "2026-11-29T15:46:00+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-11-29T15:45:22+00:00"
+   "last_ok": "2026-11-29T16:30:39+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 628,
-   "last_ok": "2026-11-29T15:45:22+00:00"
+   "last_ok": "2026-11-29T16:30:39+00:00"
   }
  },
  "last_heartbeat": "2026-11-22T22:30:25+00:00",
@@ -813,6 +815,7 @@
  "sent_week": 77,
  "sympla_extra": {
   "140593": "https://www.sympla.com.br/evento/empregabilidade-estrategias-para-se-tornar-um-profissional-atrativo-no-mercado-de-trabalho/140593",
+  "3667030": "https://www.sympla.com.br/evento/formatura-dhauz-fim-de-ano-major-lock-10-12/3667030?algoliaID=8cd7be5844010cbba03bb4c35e93c593&mp_rloc=Eventos+na+pr%C3%B3xima+semana&mp_rtil=O+que+fazer",
   "37992": "https://www.sympla.com.br/evento/sem-bigode/37992"
  },
  "sympla_fail": {},
