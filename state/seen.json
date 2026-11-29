@@ -747,17 +747,17 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 20,
-   "last_ok": "2026-11-28T23:18:27+00:00"
+   "last_ok": "2026-11-29T00:16:45+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 6,
-   "last_ok": "2026-11-28T23:18:29+00:00"
+   "last_ok": "2026-11-29T00:16:46+00:00"
   },
   "Sympla": {
    "alerted": false,
-   "bad_runs": 1,
+   "bad_runs": 2,
    "last_count": 31399,
    "last_error": "RuntimeError: todas as páginas lidas parecem 'encerradas' (detecção suspeita)",
    "last_ok": "2026-11-28T22:29:51+00:00"
@@ -766,13 +766,13 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-11-28T23:19:08+00:00"
+   "last_ok": "2026-11-29T00:17:26+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 175,
-   "last_ok": "2026-11-28T23:19:07+00:00"
+   "last_ok": "2026-11-29T00:17:25+00:00"
   }
  },
  "last_heartbeat": "2026-11-22T22:30:25+00:00",
