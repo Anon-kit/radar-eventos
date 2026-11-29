@@ -404,6 +404,7 @@
   "tag:google.com,2013:googlealerts/feed:2562576177511630755",
   "tag:google.com,2013:googlealerts/feed:2573159159300406189",
   "tag:google.com,2013:googlealerts/feed:2588678224683308554",
+  "tag:google.com,2013:googlealerts/feed:2634219709726341517",
   "tag:google.com,2013:googlealerts/feed:2690339104511520889",
   "tag:google.com,2013:googlealerts/feed:269235342713886984",
   "tag:google.com,2013:googlealerts/feed:2709397340222070767",
@@ -774,31 +775,32 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 23,
-   "last_ok": "2026-11-29T17:24:11+00:00"
+   "last_ok": "2026-11-29T18:17:29+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 6,
-   "last_ok": "2026-11-29T17:24:12+00:00"
+   "last_ok": "2026-11-29T18:17:30+00:00"
   },
   "Sympla": {
    "alerted": false,
-   "bad_runs": 0,
+   "bad_runs": 1,
    "last_count": 31399,
+   "last_error": "RuntimeError: todas as páginas lidas parecem 'encerradas' (detecção suspeita)",
    "last_ok": "2026-11-29T17:25:57+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-11-29T17:25:32+00:00"
+   "last_ok": "2026-11-29T18:18:53+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 502,
-   "last_ok": "2026-11-29T17:25:32+00:00"
+   "last_ok": "2026-11-29T18:18:53+00:00"
   }
  },
  "last_heartbeat": "2026-11-22T22:30:25+00:00",
@@ -816,6 +818,7 @@
  "sent_week": 77,
  "sympla_extra": {
   "140593": "https://www.sympla.com.br/evento/empregabilidade-estrategias-para-se-tornar-um-profissional-atrativo-no-mercado-de-trabalho/140593",
+  "3657703": "https://www.sympla.com.br/evento/graduacao-e-confraternizacao-15-anos-gbfp/3657703?algoliaID=91b6a80fdae8bf6f1cd0d28c685ce74b&mp_rloc=Na+pr%C3%B3xima+semana&mp_rtil=O+que+fazer",
   "37992": "https://www.sympla.com.br/evento/sem-bigode/37992"
  },
  "sympla_fail": {},
