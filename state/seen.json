@@ -35,6 +35,7 @@
   "tag:google.com,2013:googlealerts/feed:10838848352620639809",
   "tag:google.com,2013:googlealerts/feed:10842929076413120263",
   "tag:google.com,2013:googlealerts/feed:10849487160879215009",
+  "tag:google.com,2013:googlealerts/feed:10854869583810556633",
   "tag:google.com,2013:googlealerts/feed:10889449080305505874",
   "tag:google.com,2013:googlealerts/feed:10923268022335627738",
   "tag:google.com,2013:googlealerts/feed:10953293591514342391",
@@ -188,6 +189,7 @@
   "tag:google.com,2013:googlealerts/feed:13676281697013121616",
   "tag:google.com,2013:googlealerts/feed:13680447761779295957",
   "tag:google.com,2013:googlealerts/feed:1370211763846974234",
+  "tag:google.com,2013:googlealerts/feed:13712676468471481976",
   "tag:google.com,2013:googlealerts/feed:13730526242188906485",
   "tag:google.com,2013:googlealerts/feed:1375913653567910783",
   "tag:google.com,2013:googlealerts/feed:13795446317405282719",
@@ -891,32 +893,32 @@
   "Alertas": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 26,
-   "last_ok": "2026-12-02T15:16:16+00:00"
+   "last_count": 23,
+   "last_ok": "2026-12-02T17:30:32+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 7,
-   "last_ok": "2026-12-02T15:16:17+00:00"
+   "last_ok": "2026-12-02T17:30:33+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-02T15:18:07+00:00"
+   "last_ok": "2026-12-02T17:32:30+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-02T15:18:06+00:00"
+   "last_ok": "2026-12-02T17:32:30+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 675,
-   "last_ok": "2026-12-02T15:18:05+00:00"
+   "last_count": 676,
+   "last_ok": "2026-12-02T17:32:29+00:00"
   }
  },
  "last_heartbeat": "2026-11-29T23:20:53+00:00",
@@ -932,7 +934,7 @@
   "4280"
  ],
  "probe_sent": true,
- "sent_week": 32,
+ "sent_week": 35,
  "sympla_extra": {},
  "sympla_fail": {},
  "sympla_lastmod": "2026-11-25T04:04+00:00",
@@ -79196,6 +79198,7 @@
   "3671916",
   "3671949",
   "3671954",
+  "3671971",
   "3671996",
   "3672014",
   "3672018",
@@ -79245,12 +79248,17 @@
   "3673424",
   "3673429",
   "3673450",
+  "3673457",
   "3673522",
   "3673527",
   "3673529",
   "3673548",
   "3673555",
-  "3673576"
+  "3673576",
+  "3673596",
+  "3673681",
+  "3673685",
+  "3673723"
  ],
  "sympla_stale": true,
  "sympla_stale2": false
