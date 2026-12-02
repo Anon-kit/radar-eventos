@@ -875,7 +875,7 @@
   "sympla_lista2": true
  },
  "channel_problems": {},
- "channels_checked": "2026-12-01T10:40:20+00:00",
+ "channels_checked": "2026-12-02T12:51:12+00:00",
  "channels_verified_once": true,
  "feed_init": [
   "409a21cd",
@@ -888,31 +888,31 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 26,
-   "last_ok": "2026-12-02T10:30:59+00:00"
+   "last_ok": "2026-12-02T12:48:54+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 7,
-   "last_ok": "2026-12-02T10:31:00+00:00"
+   "last_ok": "2026-12-02T12:48:55+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-02T10:33:30+00:00"
+   "last_ok": "2026-12-02T12:51:12+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-02T10:33:29+00:00"
+   "last_ok": "2026-12-02T12:51:11+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 667,
-   "last_ok": "2026-12-02T10:33:29+00:00"
+   "last_count": 659,
+   "last_ok": "2026-12-02T12:51:11+00:00"
   }
  },
  "last_heartbeat": "2026-11-29T23:20:53+00:00",
@@ -928,7 +928,7 @@
   "4280"
  ],
  "probe_sent": true,
- "sent_week": 29,
+ "sent_week": 30,
  "sympla_extra": {},
  "sympla_fail": {},
  "sympla_lastmod": "2026-11-25T04:04+00:00",
@@ -79229,6 +79229,7 @@
   "3672831",
   "3672886",
   "3672899",
+  "3673089",
   "3673095",
   "3673119",
   "3673144"
