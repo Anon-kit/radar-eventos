@@ -18,6 +18,7 @@
   "tag:google.com,2013:googlealerts/feed:10357763862423923943",
   "tag:google.com,2013:googlealerts/feed:10360013345426681756",
   "tag:google.com,2013:googlealerts/feed:10421100057326643140",
+  "tag:google.com,2013:googlealerts/feed:10423954463549198094",
   "tag:google.com,2013:googlealerts/feed:10452172842395367442",
   "tag:google.com,2013:googlealerts/feed:10461055435370152291",
   "tag:google.com,2013:googlealerts/feed:10493071718448357296",
@@ -218,6 +219,7 @@
   "tag:google.com,2013:googlealerts/feed:14010071879760314699",
   "tag:google.com,2013:googlealerts/feed:14055836754533731190",
   "tag:google.com,2013:googlealerts/feed:14067609238637661749",
+  "tag:google.com,2013:googlealerts/feed:14089942764103166226",
   "tag:google.com,2013:googlealerts/feed:1409063143888535897",
   "tag:google.com,2013:googlealerts/feed:14092165909511074208",
   "tag:google.com,2013:googlealerts/feed:14106993306022174842",
@@ -508,6 +510,7 @@
   "tag:google.com,2013:googlealerts/feed:2709761110640378300",
   "tag:google.com,2013:googlealerts/feed:2732743566988661651",
   "tag:google.com,2013:googlealerts/feed:2748977017230333206",
+  "tag:google.com,2013:googlealerts/feed:2767202368234626218",
   "tag:google.com,2013:googlealerts/feed:2835653878363363501",
   "tag:google.com,2013:googlealerts/feed:2836379682807347208",
   "tag:google.com,2013:googlealerts/feed:2837567997616187675",
@@ -937,31 +940,31 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 22,
-   "last_ok": "2026-12-03T17:00:24+00:00"
+   "last_ok": "2026-12-03T19:13:17+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 7,
-   "last_ok": "2026-12-03T17:00:25+00:00"
+   "last_ok": "2026-12-03T19:13:18+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-03T17:02:26+00:00"
+   "last_ok": "2026-12-03T19:15:02+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-03T17:02:23+00:00"
+   "last_ok": "2026-12-03T19:15:02+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 686,
-   "last_ok": "2026-12-03T17:02:22+00:00"
+   "last_count": 696,
+   "last_ok": "2026-12-03T19:15:01+00:00"
   }
  },
  "last_heartbeat": "2026-11-29T23:20:53+00:00",
