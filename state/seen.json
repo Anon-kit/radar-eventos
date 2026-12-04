@@ -399,6 +399,7 @@
   "tag:google.com,2013:googlealerts/feed:17103371044911388854",
   "tag:google.com,2013:googlealerts/feed:17143381880809426079",
   "tag:google.com,2013:googlealerts/feed:17160298639208805548",
+  "tag:google.com,2013:googlealerts/feed:17161479084751331944",
   "tag:google.com,2013:googlealerts/feed:17164921541694738783",
   "tag:google.com,2013:googlealerts/feed:17166372838144840975",
   "tag:google.com,2013:googlealerts/feed:17182366420434380804",
@@ -519,6 +520,7 @@
   "tag:google.com,2013:googlealerts/feed:2528441459726850282",
   "tag:google.com,2013:googlealerts/feed:2534081701584341700",
   "tag:google.com,2013:googlealerts/feed:2548866315387175189",
+  "tag:google.com,2013:googlealerts/feed:2553158672449679580",
   "tag:google.com,2013:googlealerts/feed:2562576177511630755",
   "tag:google.com,2013:googlealerts/feed:2573159159300406189",
   "tag:google.com,2013:googlealerts/feed:2588678224683308554",
@@ -948,6 +950,7 @@
   "tag:google.com,2013:googlealerts/feed:9883155813426070978",
   "tag:google.com,2013:googlealerts/feed:9900080548314999186",
   "tag:google.com,2013:googlealerts/feed:9902292065231919872",
+  "tag:google.com,2013:googlealerts/feed:9908756781745790491",
   "tag:google.com,2013:googlealerts/feed:9956538812830536835",
   "tag:google.com,2013:googlealerts/feed:995728767867516214",
   "tag:google.com,2013:googlealerts/feed:9976906039112828585",
@@ -974,32 +977,32 @@
   "Alertas": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 20,
-   "last_ok": "2026-12-04T19:53:32+00:00"
+   "last_count": 21,
+   "last_ok": "2026-12-04T20:51:20+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 7,
-   "last_ok": "2026-12-04T19:53:33+00:00"
+   "last_ok": "2026-12-04T20:51:21+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-04T19:54:44+00:00"
+   "last_ok": "2026-12-04T20:53:04+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-04T19:54:44+00:00"
+   "last_ok": "2026-12-04T20:53:03+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 702,
-   "last_ok": "2026-12-04T19:54:44+00:00"
+   "last_count": 698,
+   "last_ok": "2026-12-04T20:53:03+00:00"
   }
  },
  "last_heartbeat": "2026-11-29T23:20:53+00:00",
@@ -1015,7 +1018,7 @@
   "4280"
  ],
  "probe_sent": true,
- "sent_week": 63,
+ "sent_week": 64,
  "sympla_extra": {},
  "sympla_fail": {},
  "sympla_lastmod": "2026-11-25T04:04+00:00",
@@ -79436,7 +79439,12 @@
   "3675859",
   "3675860",
   "3675862",
-  "3675925"
+  "3675905",
+  "3675925",
+  "3675934",
+  "3675957",
+  "3675984",
+  "3676019"
  ],
  "sympla_stale": true,
  "sympla_stale2": false
