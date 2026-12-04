@@ -975,31 +975,31 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 20,
-   "last_ok": "2026-12-04T18:30:50+00:00"
+   "last_ok": "2026-12-04T19:53:32+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 7,
-   "last_ok": "2026-12-04T18:30:51+00:00"
+   "last_ok": "2026-12-04T19:53:33+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-04T18:32:46+00:00"
+   "last_ok": "2026-12-04T19:54:44+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-04T18:32:45+00:00"
+   "last_ok": "2026-12-04T19:54:44+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 702,
-   "last_ok": "2026-12-04T18:32:44+00:00"
+   "last_ok": "2026-12-04T19:54:44+00:00"
   }
  },
  "last_heartbeat": "2026-11-29T23:20:53+00:00",
