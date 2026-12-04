@@ -322,6 +322,7 @@
   "tag:google.com,2013:googlealerts/feed:15711389398010142477",
   "tag:google.com,2013:googlealerts/feed:15779021125807857448",
   "tag:google.com,2013:googlealerts/feed:15795438649304075136",
+  "tag:google.com,2013:googlealerts/feed:15808504624030194093",
   "tag:google.com,2013:googlealerts/feed:15820867872747379082",
   "tag:google.com,2013:googlealerts/feed:15826407546671506992",
   "tag:google.com,2013:googlealerts/feed:15838955951603219485",
@@ -587,6 +588,7 @@
   "tag:google.com,2013:googlealerts/feed:4006454297068831338",
   "tag:google.com,2013:googlealerts/feed:4007795052912605797",
   "tag:google.com,2013:googlealerts/feed:4061727261008449732",
+  "tag:google.com,2013:googlealerts/feed:4062739563031462827",
   "tag:google.com,2013:googlealerts/feed:4065167832871191252",
   "tag:google.com,2013:googlealerts/feed:4074488970414455331",
   "tag:google.com,2013:googlealerts/feed:407695562364130868",
@@ -941,32 +943,32 @@
   "Alertas": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 22,
-   "last_ok": "2026-12-03T23:14:04+00:00"
+   "last_count": 20,
+   "last_ok": "2026-12-04T01:29:58+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 7,
-   "last_ok": "2026-12-03T23:14:05+00:00"
+   "last_ok": "2026-12-04T01:29:59+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-03T23:15:53+00:00"
+   "last_ok": "2026-12-04T01:31:41+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-03T23:15:52+00:00"
+   "last_ok": "2026-12-04T01:31:41+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 689,
-   "last_ok": "2026-12-03T23:15:52+00:00"
+   "last_ok": "2026-12-04T01:31:40+00:00"
   }
  },
  "last_heartbeat": "2026-11-29T23:20:53+00:00",
@@ -79067,6 +79069,7 @@
   "3667391",
   "3667411",
   "3667442",
+  "3667456",
   "3667653",
   "3667698",
   "3667723",
@@ -79350,6 +79353,7 @@
   "3674473",
   "3674487",
   "3674489",
+  "3674501",
   "3674541",
   "3674551",
   "3674556",
@@ -79368,7 +79372,8 @@
   "3674950",
   "3674979",
   "3675027",
-  "3675217"
+  "3675217",
+  "3675234"
  ],
  "sympla_stale": true,
  "sympla_stale2": false
