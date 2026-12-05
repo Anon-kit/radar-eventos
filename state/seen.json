@@ -25,6 +25,7 @@
   "tag:google.com,2013:googlealerts/feed:10493071718448357296",
   "tag:google.com,2013:googlealerts/feed:10496364257721926913",
   "tag:google.com,2013:googlealerts/feed:10497644352225355656",
+  "tag:google.com,2013:googlealerts/feed:10504389763723905325",
   "tag:google.com,2013:googlealerts/feed:10513168187032818336",
   "tag:google.com,2013:googlealerts/feed:10517464826257796691",
   "tag:google.com,2013:googlealerts/feed:10595831835758279910",
@@ -669,6 +670,7 @@
   "tag:google.com,2013:googlealerts/feed:4469136328800829118",
   "tag:google.com,2013:googlealerts/feed:4472620036826272450",
   "tag:google.com,2013:googlealerts/feed:4482124115025948478",
+  "tag:google.com,2013:googlealerts/feed:4503597668198043857",
   "tag:google.com,2013:googlealerts/feed:4504854416688516422",
   "tag:google.com,2013:googlealerts/feed:450835275733709529",
   "tag:google.com,2013:googlealerts/feed:45289545902054126",
@@ -1012,32 +1014,32 @@
   "Alertas": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 31,
-   "last_ok": "2026-12-05T19:34:31+00:00"
+   "last_count": 30,
+   "last_ok": "2026-12-05T20:33:45+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 7,
-   "last_ok": "2026-12-05T19:34:32+00:00"
+   "last_ok": "2026-12-05T20:33:46+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-05T19:36:01+00:00"
+   "last_ok": "2026-12-05T20:34:42+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-05T19:36:01+00:00"
+   "last_ok": "2026-12-05T20:34:41+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 551,
-   "last_ok": "2026-12-05T19:36:01+00:00"
+   "last_ok": "2026-12-05T20:34:41+00:00"
   }
  },
  "last_heartbeat": "2026-11-29T23:20:53+00:00",
@@ -1053,7 +1055,7 @@
   "4280"
  ],
  "probe_sent": true,
- "sent_week": 71,
+ "sent_week": 72,
  "sympla_extra": {},
  "sympla_fail": {},
  "sympla_lastmod": "2026-11-25T04:04+00:00",
@@ -79432,6 +79434,7 @@
   "3674307",
   "3674370",
   "3674395",
+  "3674448",
   "3674450",
   "3674454",
   "3674456",
