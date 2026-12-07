@@ -1084,32 +1084,32 @@
   "Alertas": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 35,
-   "last_ok": "2026-12-07T10:20:16+00:00"
+   "last_count": 30,
+   "last_ok": "2026-12-07T11:36:53+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 4,
-   "last_ok": "2026-12-07T10:20:17+00:00"
+   "last_ok": "2026-12-07T11:36:54+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-07T10:21:21+00:00"
+   "last_ok": "2026-12-07T11:38:30+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-07T10:21:21+00:00"
+   "last_ok": "2026-12-07T11:38:30+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 577,
-   "last_ok": "2026-12-07T10:21:21+00:00"
+   "last_count": 621,
+   "last_ok": "2026-12-07T11:38:30+00:00"
   }
  },
  "last_heartbeat": "2026-12-06T23:24:07+00:00",
