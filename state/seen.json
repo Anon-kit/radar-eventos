@@ -75,6 +75,7 @@
   "tag:google.com,2013:googlealerts/feed:11152631584228491095",
   "tag:google.com,2013:googlealerts/feed:11168780212147929969",
   "tag:google.com,2013:googlealerts/feed:11190021486054108337",
+  "tag:google.com,2013:googlealerts/feed:11193378585989964993",
   "tag:google.com,2013:googlealerts/feed:1120787528135597028",
   "tag:google.com,2013:googlealerts/feed:11225600775932869263",
   "tag:google.com,2013:googlealerts/feed:11230606401536540779",
@@ -973,6 +974,7 @@
   "tag:google.com,2013:googlealerts/feed:7741211643557912419",
   "tag:google.com,2013:googlealerts/feed:7762101230216641046",
   "tag:google.com,2013:googlealerts/feed:7774563887527454086",
+  "tag:google.com,2013:googlealerts/feed:7777315262840081644",
   "tag:google.com,2013:googlealerts/feed:7778995986024824851",
   "tag:google.com,2013:googlealerts/feed:7783723328224412322",
   "tag:google.com,2013:googlealerts/feed:7783929659147695730",
@@ -1137,31 +1139,31 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 41,
-   "last_ok": "2026-12-08T04:50:47+00:00"
+   "last_ok": "2026-12-08T05:59:45+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 4,
-   "last_ok": "2026-12-08T04:50:48+00:00"
+   "last_ok": "2026-12-08T05:59:46+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-08T04:52:38+00:00"
+   "last_ok": "2026-12-08T06:01:35+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-08T04:52:38+00:00"
+   "last_ok": "2026-12-08T06:01:33+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 686,
-   "last_ok": "2026-12-08T04:52:37+00:00"
+   "last_count": 681,
+   "last_ok": "2026-12-08T06:01:32+00:00"
   }
  },
  "last_heartbeat": "2026-12-06T23:24:07+00:00",
@@ -79815,7 +79817,8 @@
   "3678478",
   "3678481",
   "3678485",
-  "3678533"
+  "3678533",
+  "3678598"
  ],
  "sympla_stale": true,
  "sympla_stale2": false
