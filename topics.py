@@ -68,7 +68,11 @@ CHANNELS = {
     },
     "ceasa_insumos": {
         "id": "-1004303054565", "emoji": "🌾",
-        "palavras": ["ceasa", "feira de produtores", "feira de insumos", "insumos", "agroindustria", "agricultura"],
+        "palavras": ["ceasa", "feira de produtores", "feira de insumos", "insumos agricolas", "insumos agropecuarios",
+                     "insumos rurais", "agroindustria", "feira organica", "feira agroecologica",
+                     "agricultura familiar", "mercado do produtor"],
+        "so_inicio": ["agricultura"],
+        "so_titulo": ["insumos"],
     },
     "rll": {
         "id": "-1004463824122", "emoji": "🔴",
