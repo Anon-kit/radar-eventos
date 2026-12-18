@@ -25,6 +25,7 @@
   "tag:google.com,2013:googlealerts/feed:10346086796212803047",
   "tag:google.com,2013:googlealerts/feed:10357763862423923943",
   "tag:google.com,2013:googlealerts/feed:10360013345426681756",
+  "tag:google.com,2013:googlealerts/feed:10368809875346288600",
   "tag:google.com,2013:googlealerts/feed:10414968602799164839",
   "tag:google.com,2013:googlealerts/feed:10421100057326643140",
   "tag:google.com,2013:googlealerts/feed:10423954463549198094",
@@ -61,6 +62,7 @@
   "tag:google.com,2013:googlealerts/feed:10783023680441496877",
   "tag:google.com,2013:googlealerts/feed:10783625019237735850",
   "tag:google.com,2013:googlealerts/feed:10789515020591059577",
+  "tag:google.com,2013:googlealerts/feed:10792060071504924210",
   "tag:google.com,2013:googlealerts/feed:1080684623635415131",
   "tag:google.com,2013:googlealerts/feed:10815968888118875598",
   "tag:google.com,2013:googlealerts/feed:10816556989547866291",
@@ -530,6 +532,7 @@
   "tag:google.com,2013:googlealerts/feed:15947388399636295956",
   "tag:google.com,2013:googlealerts/feed:1595773944167228118",
   "tag:google.com,2013:googlealerts/feed:15980937077298164688",
+  "tag:google.com,2013:googlealerts/feed:15989249085068390628",
   "tag:google.com,2013:googlealerts/feed:15997100197397129705",
   "tag:google.com,2013:googlealerts/feed:16000493409253560708",
   "tag:google.com,2013:googlealerts/feed:16020851189887256746",
@@ -735,6 +738,7 @@
   "tag:google.com,2013:googlealerts/feed:18224399525083160765",
   "tag:google.com,2013:googlealerts/feed:1822543897976004357",
   "tag:google.com,2013:googlealerts/feed:18229293701127598546",
+  "tag:google.com,2013:googlealerts/feed:18232331947002561656",
   "tag:google.com,2013:googlealerts/feed:18239230181607435343",
   "tag:google.com,2013:googlealerts/feed:18253182338593389930",
   "tag:google.com,2013:googlealerts/feed:18258746412418234805",
@@ -866,6 +870,7 @@
   "tag:google.com,2013:googlealerts/feed:2941048511123849731",
   "tag:google.com,2013:googlealerts/feed:2947689018642041122",
   "tag:google.com,2013:googlealerts/feed:2968285661758203876",
+  "tag:google.com,2013:googlealerts/feed:2979027343284146396",
   "tag:google.com,2013:googlealerts/feed:298239320293485497",
   "tag:google.com,2013:googlealerts/feed:2983483470596993298",
   "tag:google.com,2013:googlealerts/feed:3031946056102824850",
@@ -1247,6 +1252,7 @@
   "tag:google.com,2013:googlealerts/feed:700090914290886685",
   "tag:google.com,2013:googlealerts/feed:7019958826293398020",
   "tag:google.com,2013:googlealerts/feed:7029925899337761590",
+  "tag:google.com,2013:googlealerts/feed:7036263600396303445",
   "tag:google.com,2013:googlealerts/feed:7046499409441311145",
   "tag:google.com,2013:googlealerts/feed:7058626819515264406",
   "tag:google.com,2013:googlealerts/feed:7062864529148726301",
@@ -1516,7 +1522,7 @@
   "sympla_lista2": true
  },
  "channel_problems": {},
- "channels_checked": "2026-12-17T19:15:07+00:00",
+ "channels_checked": "2026-12-18T19:59:45+00:00",
  "channels_verified_once": true,
  "feed_init": [
   "409a21cd",
@@ -1528,32 +1534,32 @@
   "Alertas": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 24,
-   "last_ok": "2026-12-18T15:16:09+00:00"
+   "last_count": 22,
+   "last_ok": "2026-12-18T19:58:57+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 6,
-   "last_ok": "2026-12-18T15:16:10+00:00"
+   "last_ok": "2026-12-18T19:58:58+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-18T15:16:54+00:00"
+   "last_ok": "2026-12-18T19:59:45+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-18T15:16:53+00:00"
+   "last_ok": "2026-12-18T19:59:44+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 226,
-   "last_ok": "2026-12-18T15:16:53+00:00"
+   "last_count": 229,
+   "last_ok": "2026-12-18T19:59:43+00:00"
   }
  },
  "last_heartbeat": "2026-12-14T05:18:54+00:00",
@@ -80426,6 +80432,7 @@
   "3680603",
   "3680618",
   "3680623",
+  "3680625",
   "3680645",
   "3680667",
   "3680668",
@@ -80615,13 +80622,18 @@
   "3685891",
   "3685896",
   "3685904",
+  "3685912",
   "3685973",
   "3685987",
   "3686029",
   "3686045",
   "3686095",
+  "3686123",
   "3686130",
-  "3686135"
+  "3686135",
+  "3686266",
+  "3686363",
+  "3686395"
  ],
  "sympla_stale": true,
  "sympla_stale2": true
