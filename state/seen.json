@@ -1275,6 +1275,7 @@
   "tag:google.com,2013:googlealerts/feed:5598807934305832636",
   "tag:google.com,2013:googlealerts/feed:5607689687041849308",
   "tag:google.com,2013:googlealerts/feed:5621780224097683956",
+  "tag:google.com,2013:googlealerts/feed:5627714021430218971",
   "tag:google.com,2013:googlealerts/feed:5637409778831738547",
   "tag:google.com,2013:googlealerts/feed:5644549476961913163",
   "tag:google.com,2013:googlealerts/feed:5659457541248962170",
@@ -1695,6 +1696,7 @@
   "tag:google.com,2013:googlealerts/feed:9744414654274478565",
   "tag:google.com,2013:googlealerts/feed:9745558248777359672",
   "tag:google.com,2013:googlealerts/feed:9747287285105288224",
+  "tag:google.com,2013:googlealerts/feed:9751084712519069785",
   "tag:google.com,2013:googlealerts/feed:9761702494627972696",
   "tag:google.com,2013:googlealerts/feed:9773029117792376417",
   "tag:google.com,2013:googlealerts/feed:9785164812982157807",
@@ -1723,8 +1725,10 @@
   "sympla_lista": true,
   "sympla_lista2": true
  },
- "channel_problems": {},
- "channels_checked": "2026-12-22T03:14:10+00:00",
+ "channel_problems": {
+  "-1004320965396": "URLError"
+ },
+ "channels_checked": "2026-12-23T09:47:37+00:00",
  "channels_verified_once": true,
  "feed_init": [
   "409a21cd",
@@ -1737,31 +1741,31 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 23,
-   "last_ok": "2026-12-23T02:52:24+00:00"
+   "last_ok": "2026-12-23T09:46:53+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 6,
-   "last_ok": "2026-12-23T02:52:25+00:00"
+   "last_ok": "2026-12-23T09:46:54+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-23T02:53:11+00:00"
+   "last_ok": "2026-12-23T09:47:37+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-23T02:53:09+00:00"
+   "last_ok": "2026-12-23T09:47:37+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 234,
-   "last_ok": "2026-12-23T02:53:09+00:00"
+   "last_count": 227,
+   "last_ok": "2026-12-23T09:47:37+00:00"
   }
  },
  "last_heartbeat": "2026-12-21T13:28:13+00:00",
