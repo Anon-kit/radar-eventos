@@ -195,6 +195,7 @@
   "tag:google.com,2013:googlealerts/feed:1174201875140617185",
   "tag:google.com,2013:googlealerts/feed:11748180710419025725",
   "tag:google.com,2013:googlealerts/feed:11755009502608223153",
+  "tag:google.com,2013:googlealerts/feed:11757312273282261110",
   "tag:google.com,2013:googlealerts/feed:11794917516117735884",
   "tag:google.com,2013:googlealerts/feed:11794943051108087147",
   "tag:google.com,2013:googlealerts/feed:11799641519405802502",
@@ -827,6 +828,7 @@
   "tag:google.com,2013:googlealerts/feed:17812289242157327839",
   "tag:google.com,2013:googlealerts/feed:17813217237830875905",
   "tag:google.com,2013:googlealerts/feed:17825215130092628041",
+  "tag:google.com,2013:googlealerts/feed:17852404770234121583",
   "tag:google.com,2013:googlealerts/feed:17870734734958914900",
   "tag:google.com,2013:googlealerts/feed:17888899738932842729",
   "tag:google.com,2013:googlealerts/feed:17898404354384888315",
@@ -1797,7 +1799,7 @@
   "sympla_lista2": true
  },
  "channel_problems": {},
- "channels_checked": "2026-12-25T21:30:39+00:00",
+ "channels_checked": "2026-12-26T22:58:41+00:00",
  "channels_verified_once": true,
  "feed_init": [
   "409a21cd",
@@ -1809,32 +1811,32 @@
   "Alertas": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 11,
-   "last_ok": "2026-12-26T19:21:19+00:00"
+   "last_count": 13,
+   "last_ok": "2026-12-26T22:58:00+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 5,
-   "last_ok": "2026-12-26T19:21:20+00:00"
+   "last_ok": "2026-12-26T22:58:01+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-26T19:22:02+00:00"
+   "last_ok": "2026-12-26T22:58:41+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-26T19:22:02+00:00"
+   "last_ok": "2026-12-26T22:58:40+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 206,
-   "last_ok": "2026-12-26T19:22:01+00:00"
+   "last_count": 204,
+   "last_ok": "2026-12-26T22:58:40+00:00"
   }
  },
  "last_heartbeat": "2026-12-21T13:28:13+00:00",
@@ -81169,7 +81171,8 @@
   "3690212",
   "3690303",
   "3690366",
-  "3690394"
+  "3690394",
+  "3690476"
  ],
  "sympla_stale": true,
  "sympla_stale2": true
