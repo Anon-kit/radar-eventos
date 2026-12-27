@@ -332,6 +332,7 @@
   "tag:google.com,2013:googlealerts/feed:13078878668293125709",
   "tag:google.com,2013:googlealerts/feed:13080843463611457635",
   "tag:google.com,2013:googlealerts/feed:13092366967015071274",
+  "tag:google.com,2013:googlealerts/feed:13098780274227482064",
   "tag:google.com,2013:googlealerts/feed:13104570093141080620",
   "tag:google.com,2013:googlealerts/feed:13112302355184427159",
   "tag:google.com,2013:googlealerts/feed:13127554683233286056",
@@ -341,6 +342,7 @@
   "tag:google.com,2013:googlealerts/feed:13164956824784269773",
   "tag:google.com,2013:googlealerts/feed:13168205065653156378",
   "tag:google.com,2013:googlealerts/feed:13188029425798984322",
+  "tag:google.com,2013:googlealerts/feed:13190853577751267147",
   "tag:google.com,2013:googlealerts/feed:13194239784842237109",
   "tag:google.com,2013:googlealerts/feed:1320008907993321090",
   "tag:google.com,2013:googlealerts/feed:13209890277160477995",
@@ -1812,31 +1814,31 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 13,
-   "last_ok": "2026-12-26T22:58:00+00:00"
+   "last_ok": "2026-12-27T02:27:25+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 5,
-   "last_ok": "2026-12-26T22:58:01+00:00"
+   "last_ok": "2026-12-27T02:27:26+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-26T22:58:41+00:00"
+   "last_ok": "2026-12-27T02:28:11+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-26T22:58:40+00:00"
+   "last_ok": "2026-12-27T02:28:11+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 204,
-   "last_ok": "2026-12-26T22:58:40+00:00"
+   "last_count": 207,
+   "last_ok": "2026-12-27T02:28:10+00:00"
   }
  },
  "last_heartbeat": "2026-12-21T13:28:13+00:00",
@@ -15507,6 +15509,7 @@
   "2749806",
   "2750580",
   "2752605",
+  "2753826",
   "2754136",
   "2754227",
   "2754279",
@@ -81172,7 +81175,8 @@
   "3690303",
   "3690366",
   "3690394",
-  "3690476"
+  "3690476",
+  "3690509"
  ],
  "sympla_stale": true,
  "sympla_stale2": true
