@@ -62,6 +62,7 @@
   "tag:google.com,2013:googlealerts/feed:10602180929499098936",
   "tag:google.com,2013:googlealerts/feed:10626144855455300949",
   "tag:google.com,2013:googlealerts/feed:10653064258235387315",
+  "tag:google.com,2013:googlealerts/feed:10657322775628669401",
   "tag:google.com,2013:googlealerts/feed:10659297882810801840",
   "tag:google.com,2013:googlealerts/feed:10665123864335811772",
   "tag:google.com,2013:googlealerts/feed:10665736198306745611",
@@ -613,6 +614,7 @@
   "tag:google.com,2013:googlealerts/feed:15779021125807857448",
   "tag:google.com,2013:googlealerts/feed:15795438649304075136",
   "tag:google.com,2013:googlealerts/feed:15808504624030194093",
+  "tag:google.com,2013:googlealerts/feed:15809886633653877281",
   "tag:google.com,2013:googlealerts/feed:15811296555544943481",
   "tag:google.com,2013:googlealerts/feed:15820867872747379082",
   "tag:google.com,2013:googlealerts/feed:15822228913543360758",
@@ -830,6 +832,7 @@
   "tag:google.com,2013:googlealerts/feed:17717666043281052270",
   "tag:google.com,2013:googlealerts/feed:17737923910407035249",
   "tag:google.com,2013:googlealerts/feed:17740773191083892",
+  "tag:google.com,2013:googlealerts/feed:17742043377185124005",
   "tag:google.com,2013:googlealerts/feed:17762684812350815207",
   "tag:google.com,2013:googlealerts/feed:17763265160290030679",
   "tag:google.com,2013:googlealerts/feed:17766384924978838666",
@@ -1355,6 +1358,7 @@
   "tag:google.com,2013:googlealerts/feed:5687784527800135895",
   "tag:google.com,2013:googlealerts/feed:5695379466637370433",
   "tag:google.com,2013:googlealerts/feed:5695717915329443619",
+  "tag:google.com,2013:googlealerts/feed:5695992044939695965",
   "tag:google.com,2013:googlealerts/feed:570831129596504304",
   "tag:google.com,2013:googlealerts/feed:5713280523776102936",
   "tag:google.com,2013:googlealerts/feed:5720286315107131743",
@@ -1830,31 +1834,31 @@
    "alerted": false,
    "bad_runs": 0,
    "last_count": 18,
-   "last_ok": "2026-12-28T01:15:29+00:00"
+   "last_ok": "2026-12-28T08:44:59+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 5,
-   "last_ok": "2026-12-28T01:15:30+00:00"
+   "last_ok": "2026-12-28T08:45:00+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-28T01:16:10+00:00"
+   "last_ok": "2026-12-28T08:45:42+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-28T01:16:10+00:00"
+   "last_ok": "2026-12-28T08:45:42+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 193,
-   "last_ok": "2026-12-28T01:16:10+00:00"
+   "last_count": 214,
+   "last_ok": "2026-12-28T08:45:41+00:00"
   }
  },
  "last_heartbeat": "2026-12-21T13:28:13+00:00",
@@ -1872,7 +1876,7 @@
   "4307"
  ],
  "probe_sent": true,
- "sent_week": 29,
+ "sent_week": 32,
  "sympla_extra": {},
  "sympla_fail": {},
  "sympla_lastmod": "2026-11-25T04:04+00:00",
@@ -80768,6 +80772,7 @@
   "3679828",
   "3679838",
   "3679839",
+  "3679841",
   "3679847",
   "3679864",
   "3679873",
@@ -80795,6 +80800,7 @@
   "3680668",
   "3680669",
   "3680670",
+  "3680711",
   "3680728",
   "3680733",
   "3680815",
@@ -80941,6 +80947,7 @@
   "3684181",
   "3684186",
   "3684199",
+  "3684211",
   "3684224",
   "3684226",
   "3684251",
@@ -81031,6 +81038,9 @@
   "3686435",
   "3686465",
   "3686486",
+  "3686499",
+  "3686527",
+  "3686530",
   "3686532",
   "3686649",
   "3686781",
@@ -81079,6 +81089,7 @@
   "3687662",
   "3687699",
   "3687701",
+  "3687712",
   "3687736",
   "3687742",
   "3687786",
@@ -81123,6 +81134,7 @@
   "3688433",
   "3688434",
   "3688438",
+  "3688445",
   "3688446",
   "3688457",
   "3688460",
@@ -81137,6 +81149,7 @@
   "3688523",
   "3688558",
   "3688569",
+  "3688570",
   "3688578",
   "3688592",
   "3688593",
@@ -81165,6 +81178,7 @@
   "3689223",
   "3689225",
   "3689281",
+  "3689288",
   "3689308",
   "3689313",
   "3689315",
@@ -81205,13 +81219,16 @@
   "3690461",
   "3690476",
   "3690509",
+  "3690521",
   "3690523",
   "3690557",
   "3690613",
   "3690636",
   "3690646",
   "3690658",
-  "3690665"
+  "3690665",
+  "3690745",
+  "3690781"
  ],
  "sympla_stale": true,
  "sympla_stale2": true
