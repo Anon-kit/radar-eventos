@@ -20,6 +20,7 @@
   "tag:google.com,2013:googlealerts/feed:10203797027728119100",
   "tag:google.com,2013:googlealerts/feed:1021835285109580418",
   "tag:google.com,2013:googlealerts/feed:10238712725807327379",
+  "tag:google.com,2013:googlealerts/feed:10267696480712376398",
   "tag:google.com,2013:googlealerts/feed:10271945050948005160",
   "tag:google.com,2013:googlealerts/feed:10273023230680153804",
   "tag:google.com,2013:googlealerts/feed:1028310578039748251",
@@ -467,6 +468,7 @@
   "tag:google.com,2013:googlealerts/feed:14092165909511074208",
   "tag:google.com,2013:googlealerts/feed:14103240539042010818",
   "tag:google.com,2013:googlealerts/feed:14106993306022174842",
+  "tag:google.com,2013:googlealerts/feed:14122743764453473899",
   "tag:google.com,2013:googlealerts/feed:14124245312683244337",
   "tag:google.com,2013:googlealerts/feed:14150831175705168902",
   "tag:google.com,2013:googlealerts/feed:14152134180612806774",
@@ -536,6 +538,7 @@
   "tag:google.com,2013:googlealerts/feed:14608873673399362215",
   "tag:google.com,2013:googlealerts/feed:14609873270184239154",
   "tag:google.com,2013:googlealerts/feed:14629269213091055658",
+  "tag:google.com,2013:googlealerts/feed:14640905572220675445",
   "tag:google.com,2013:googlealerts/feed:14645629475062305496",
   "tag:google.com,2013:googlealerts/feed:14665978285211173307",
   "tag:google.com,2013:googlealerts/feed:14668698264326573450",
@@ -638,6 +641,7 @@
   "tag:google.com,2013:googlealerts/feed:15580185529755861556",
   "tag:google.com,2013:googlealerts/feed:1558462515533264091",
   "tag:google.com,2013:googlealerts/feed:15607719200703531791",
+  "tag:google.com,2013:googlealerts/feed:15615184829118676613",
   "tag:google.com,2013:googlealerts/feed:156273624079591444",
   "tag:google.com,2013:googlealerts/feed:15643860141210935403",
   "tag:google.com,2013:googlealerts/feed:15645716022575051359",
@@ -1193,6 +1197,7 @@
   "tag:google.com,2013:googlealerts/feed:365944479994656110",
   "tag:google.com,2013:googlealerts/feed:3662357976806078722",
   "tag:google.com,2013:googlealerts/feed:3672758922579450141",
+  "tag:google.com,2013:googlealerts/feed:3673617660787345206",
   "tag:google.com,2013:googlealerts/feed:367411163550556935",
   "tag:google.com,2013:googlealerts/feed:3676887488973496174",
   "tag:google.com,2013:googlealerts/feed:3681535591034412114",
@@ -1206,6 +1211,7 @@
   "tag:google.com,2013:googlealerts/feed:3795049535183700067",
   "tag:google.com,2013:googlealerts/feed:3796863310783392286",
   "tag:google.com,2013:googlealerts/feed:3816212253619705484",
+  "tag:google.com,2013:googlealerts/feed:3822002274941970379",
   "tag:google.com,2013:googlealerts/feed:3854612418151553763",
   "tag:google.com,2013:googlealerts/feed:3855586156321488528",
   "tag:google.com,2013:googlealerts/feed:3897191151125490832",
@@ -1620,6 +1626,7 @@
   "tag:google.com,2013:googlealerts/feed:7243281835434302781",
   "tag:google.com,2013:googlealerts/feed:727032522822103491",
   "tag:google.com,2013:googlealerts/feed:7277183498171908001",
+  "tag:google.com,2013:googlealerts/feed:7294980856085107892",
   "tag:google.com,2013:googlealerts/feed:7298721140003555805",
   "tag:google.com,2013:googlealerts/feed:7332008116123425080",
   "tag:google.com,2013:googlealerts/feed:734418618747378370",
@@ -1696,6 +1703,7 @@
   "tag:google.com,2013:googlealerts/feed:7957956550092859371",
   "tag:google.com,2013:googlealerts/feed:7961539517800450443",
   "tag:google.com,2013:googlealerts/feed:7965808843521960634",
+  "tag:google.com,2013:googlealerts/feed:7981402985326379405",
   "tag:google.com,2013:googlealerts/feed:7982977786423009667",
   "tag:google.com,2013:googlealerts/feed:8012110099033301133",
   "tag:google.com,2013:googlealerts/feed:8013582497927136375",
@@ -1758,6 +1766,7 @@
   "tag:google.com,2013:googlealerts/feed:8590848831828323454",
   "tag:google.com,2013:googlealerts/feed:8591166465020049538",
   "tag:google.com,2013:googlealerts/feed:8600075648242093022",
+  "tag:google.com,2013:googlealerts/feed:8610632207543017940",
   "tag:google.com,2013:googlealerts/feed:8616040903839204338",
   "tag:google.com,2013:googlealerts/feed:8620631543072403352",
   "tag:google.com,2013:googlealerts/feed:8625776319064857055",
@@ -1816,6 +1825,7 @@
   "tag:google.com,2013:googlealerts/feed:9135489993038429572",
   "tag:google.com,2013:googlealerts/feed:9136913467541412902",
   "tag:google.com,2013:googlealerts/feed:9144149633007324819",
+  "tag:google.com,2013:googlealerts/feed:9148640793369772251",
   "tag:google.com,2013:googlealerts/feed:9153598456240220000",
   "tag:google.com,2013:googlealerts/feed:9186450417691581968",
   "tag:google.com,2013:googlealerts/feed:9188797813968013827",
@@ -1920,7 +1930,7 @@
   "sympla_lista2": true
  },
  "channel_problems": {},
- "channels_checked": "2026-12-30T03:48:42+00:00",
+ "channels_checked": "2026-12-31T07:09:43+00:00",
  "channels_verified_once": true,
  "feed_init": [
   "409a21cd",
@@ -1932,32 +1942,32 @@
   "Alertas": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 27,
-   "last_ok": "2026-12-31T00:24:31+00:00"
+   "last_count": 26,
+   "last_ok": "2026-12-31T07:09:00+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 5,
-   "last_ok": "2026-12-31T00:24:32+00:00"
+   "last_ok": "2026-12-31T07:09:00+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-31T00:25:15+00:00"
+   "last_ok": "2026-12-31T07:09:43+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2026-12-31T00:25:15+00:00"
+   "last_ok": "2026-12-31T07:09:42+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 235,
-   "last_ok": "2026-12-31T00:25:14+00:00"
+   "last_count": 212,
+   "last_ok": "2026-12-31T07:09:42+00:00"
   }
  },
  "last_heartbeat": "2026-12-28T19:30:15+00:00",
@@ -46204,6 +46214,7 @@
   "3578519",
   "3578524",
   "3578546",
+  "3578547",
   "3578566",
   "3578577",
   "3578594",
@@ -80929,6 +80940,7 @@
   "3681462",
   "3681490",
   "3681521",
+  "3681537",
   "3681539",
   "3681552",
   "3681589",
@@ -81070,6 +81082,7 @@
   "3684454",
   "3684491",
   "3684510",
+  "3684516",
   "3684518",
   "3684519",
   "3684520",
@@ -81319,6 +81332,7 @@
   "3689989",
   "3690030",
   "3690060",
+  "3690110",
   "3690128",
   "3690132",
   "3690133",
@@ -81380,6 +81394,7 @@
   "3691310",
   "3691340",
   "3691348",
+  "3691380",
   "3691383",
   "3691409",
   "3691420",
@@ -81404,6 +81419,7 @@
   "3691669",
   "3691717",
   "3691718",
+  "3691735",
   "3691738",
   "3691821",
   "3691830",
@@ -81428,13 +81444,20 @@
   "3692198",
   "3692201",
   "3692216",
+  "3692239",
   "3692248",
   "3692251",
+  "3692279",
   "3692309",
+  "3692337",
   "3692393",
   "3692408",
+  "3692416",
   "3692507",
-  "3692536"
+  "3692512",
+  "3692521",
+  "3692536",
+  "3692575"
  ],
  "sympla_stale": true,
  "sympla_stale2": true
