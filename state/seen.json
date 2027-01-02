@@ -1392,6 +1392,7 @@
   "tag:google.com,2013:googlealerts/feed:5132176092599286964",
   "tag:google.com,2013:googlealerts/feed:5133675999471122445",
   "tag:google.com,2013:googlealerts/feed:5144119873652315911",
+  "tag:google.com,2013:googlealerts/feed:5148280779252495356",
   "tag:google.com,2013:googlealerts/feed:514860883274878995",
   "tag:google.com,2013:googlealerts/feed:5151954955287594466",
   "tag:google.com,2013:googlealerts/feed:5152240176741330631",
@@ -1634,6 +1635,7 @@
   "tag:google.com,2013:googlealerts/feed:7019958826293398020",
   "tag:google.com,2013:googlealerts/feed:7029925899337761590",
   "tag:google.com,2013:googlealerts/feed:7036263600396303445",
+  "tag:google.com,2013:googlealerts/feed:7042739142791505285",
   "tag:google.com,2013:googlealerts/feed:7046499409441311145",
   "tag:google.com,2013:googlealerts/feed:7058626819515264406",
   "tag:google.com,2013:googlealerts/feed:7062864529148726301",
@@ -1984,32 +1986,32 @@
   "Alertas": {
    "alerted": false,
    "bad_runs": 0,
-   "last_count": 13,
-   "last_ok": "2027-01-02T13:27:47+00:00"
+   "last_count": 9,
+   "last_ok": "2027-01-02T19:05:10+00:00"
   },
   "Nenety": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 3,
-   "last_ok": "2027-01-02T13:27:48+00:00"
+   "last_ok": "2027-01-02T19:05:10+00:00"
   },
   "Sympla": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2027-01-02T13:28:30+00:00"
+   "last_ok": "2027-01-02T19:05:50+00:00"
   },
   "Sympla (sitemap)": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 31399,
-   "last_ok": "2027-01-02T13:28:29+00:00"
+   "last_ok": "2027-01-02T19:05:50+00:00"
   },
   "Sympla lista": {
    "alerted": false,
    "bad_runs": 0,
    "last_count": 188,
-   "last_ok": "2027-01-02T13:28:28+00:00"
+   "last_ok": "2027-01-02T19:05:50+00:00"
   }
  },
  "last_heartbeat": "2026-12-28T19:30:15+00:00",
@@ -81548,7 +81550,9 @@
   "3692953",
   "3692964",
   "3692992",
-  "3693109"
+  "3693061",
+  "3693109",
+  "3693216"
  ],
  "sympla_stale": true,
  "sympla_stale2": true
